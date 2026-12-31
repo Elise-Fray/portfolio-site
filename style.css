@@ -47,31 +47,35 @@ h4 { font-size: 1.125rem; line-height: 1.45; }
 .experience ul { margin-top: 10px; padding-left: 1.1em; max-width: 66ch; }
 .experience li + li { margin-top: 6px; }
 .experience li::marker { color: var(--birch-dark); }
+/* Jobs with photos: text on one side, photos on the other, swapping sides with .flip */
+.experience .pictured { grid-template-columns: 1fr 1.7fr; grid-template-rows: auto 1fr; gap: 16px clamp(32px, 5vw, 72px); padding: 48px 0; }
+.experience .flip { grid-template-columns: 1.7fr 1fr; }
+.photos { grid-area: 1 / 2 / span 2; display: flex; gap: 16px; }
+.flip .photos { grid-column: 1; }
+/* flex-grow matches each aspect ratio, so photos in a row end up the same height */
+figure { flex: .75 1 0; min-width: 0; }
+figure.wide { flex-grow: 1.4; }
+figure img { display: block; width: 100%; aspect-ratio: .75; object-fit: cover; }
+.wide img { aspect-ratio: 1.4; }
+figcaption { margin-top: 10px; font-size: .9375rem; line-height: 1.45; color: var(--muted); }
+figcaption b { display: block; color: var(--ink); }
 details { border-block: 1px solid var(--rule); }
 summary { padding: 24px 0; font-size: 1.125rem; font-weight: 650; cursor: pointer; }
 dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 28px 48px; padding: 8px 0 36px; }
 dt { font-weight: 650; }
 
 /* Training: grey titles in a row, hover or tap one to show its list below */
-.training { background: #fff; }
 .training .section-head { margin-bottom: 32px; }
 .tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
 .tabs button { width: 100%; padding: clamp(14px, 2vw, 24px) clamp(10px, 2vw, 28px); border: 0; background: rgb(150 158 156 / .4); color: var(--ink); font: 800 clamp(1.3rem, 5vw, 3rem)/1.1 "Big Shoulders Display", Archivo, sans-serif; text-align: left; transition: background-color .2s; cursor: pointer; }
-.tabs button[aria-expanded="true"] { background: linear-gradient(var(--tape) 4px, var(--paper) 4px); }
+.tabs button[aria-expanded="true"] { background: linear-gradient(var(--tape) 4px, #fff 4px); }
 .tabs button:focus-visible { position: relative; }
 /* Lists share one grid cell so the page doesn't jump when they switch */
-.panels { display: grid; background: var(--paper); }
+.panels { display: grid; background: #fff; }
 .panels ul { grid-area: 1 / 1; display: grid; grid-template-columns: 1fr 1fr; align-content: start; gap: 24px clamp(24px, 5vw, 64px); padding: clamp(24px, 3vw, 40px) clamp(10px, 2vw, 28px); list-style: none; visibility: hidden; }
 .panels ul.open { visibility: visible; }
 .panels li { font-weight: 600; line-height: 1.4; }
 .panels span { display: block; font-size: .9375rem; font-weight: 400; color: var(--muted); }
-
-/* Gallery */
-.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 20px; }
-.wide { grid-column: span 2; }
-figure img { display: block; width: 100%; height: clamp(300px, 38vw, 560px); object-fit: cover; }
-figcaption { margin-top: 12px; color: var(--muted); }
-figcaption b { display: block; color: var(--ink); }
 
 /* Contact */
 .contact { background: var(--spruce); color: #fff; }
@@ -83,10 +87,10 @@ footer { display: flex; justify-content: space-between; gap: 24px; padding: 24px
   .hero { min-height: 0; }
   .hero-text { padding: 40px var(--gutter); }
   .portrait { height: 105vw; min-height: 0; }
-  .gallery { grid-template-columns: 1fr; }
-  .wide { grid-column: auto; }
-  figure img { height: 110vw; }
-  .wide img { height: 68vw; }
+  .experience .pictured { grid-template-columns: 1fr; padding: 32px 0; }
+  .pictured .photos { grid-area: auto; margin-top: 8px; }
+  figure, figure.wide { flex-grow: 1; }
+  .wide:not(:only-child) img { aspect-ratio: .75; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .tabs button { transition: none; } }
 @media (max-width: 480px) { .panels ul { grid-template-columns: 1fr; gap: 18px; } }
