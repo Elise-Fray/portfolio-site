@@ -6,7 +6,7 @@
 <title>Elise Fralick | Construction project management, Philadelphia</title>
 <meta name="description" content="Finish carpenter, crew lead and estimator in Philadelphia, moving into construction project management.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Big+Shoulders+Display:wght@800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..600&family=Hanken+Grotesk:wght@400..650&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -28,19 +28,21 @@
     <p>I'm Elise, a carpenter and builder with over 6 years of professional experience across bespoke residential and commercial projects. I am currently exploring roles in project management and coordination.</p>
   </div>
 
-  <img class="portrait" src="photos/elise.jpg" alt="Elise Fralick outdoors in a plaid work shirt, neckerchief and jeans">
+  <img class="portrait" src="photos/elise.jpg" width="720" height="790" alt="Elise Fralick outdoors in a plaid work shirt, neckerchief and jeans">
 </section>
 
-<!-- PHOTOS: they sit inside each job. To add one, save it in the photos folder, copy a <figure> line and change the
-     file name, alt text and caption. class="wide" suits landscape photos; two per job fits best. -->
+<!-- PHOTOS: they sit inside each job and are never cropped. To add one, save it in the photos folder, copy a <figure>
+     line and change the file name, width, height, alt text and caption. Each job's photo sizes are set by its class
+     name (north, cabin, ...) in the stylesheet. -->
 <section class="experience" id="experience">
   <div class="section-head">
     <h2>Work history</h2>
     <a class="button" href="resume.pdf">View my resume</a>
   </div>
 
-  <article class="pictured">
-    <header><h3>North Standard</h3><p>Philadelphia<br>May 2026 to present</p></header>
+  <article class="north">
+    <div class="job-text">
+    <header><h3>North Standard</h3><p><span>Philadelphia</span> <span class="date">May 2026 to present</span></p></header>
     <div>
       <h4>Millwork Fabricator, Installation Coordinator and Project Support</h4>
       <ul>
@@ -48,14 +50,16 @@
         <li>Fabricates custom cabinetry, built-ins, doors and moulding for restaurant and hospitality clients from architectural drawings.</li>
       </ul>
     </div>
+    </div>
     <div class="photos">
-      <figure class="wide"><img src="photos/restaurant-bar.jpg" alt="Restaurant back bar with lit wood shelving under globe lights" loading="lazy"><figcaption><b>Restaurant back bar</b> Custom millwork</figcaption></figure>
-      <figure><img src="photos/restaurant-booth.jpg" alt="Curved restaurant banquette with fluted oak end panel and green upholstery" loading="lazy"><figcaption><b>Restaurant banquette</b> Curved seat and mirror frame</figcaption></figure>
+      <figure><img src="photos/restaurant-bar.jpg" width="1067" height="708" alt="Restaurant back bar with lit wood shelving under globe lights" loading="lazy"><figcaption><b>Restaurant back bar</b> Custom millwork</figcaption></figure>
+      <figure><img src="photos/restaurant-booth.jpg" width="1068" height="1428" alt="Curved restaurant banquette with fluted oak end panel and green upholstery" loading="lazy"><figcaption><b>Restaurant banquette</b> Curved seat and mirror frame</figcaption></figure>
     </div>
   </article>
 
-  <article class="pictured flip">
-    <header><h3>Off-grid cabin</h3><p>Dubois, WY<br>Three seasonal stints, 2023 to 2026</p></header>
+  <article class="cabin">
+    <div class="job-text">
+    <header><h3>Off-grid cabin</h3><p><span>Dubois, WY</span> <span class="date">Three seasonal stints, 2023 to 2026</span></p></header>
     <div>
       <h4>Co-Builder for a private client</h4>
       <ul>
@@ -63,25 +67,29 @@
         <li>Site prep, concrete, ICF block and on-site timber milling, plus septic and well coordination.</li>
       </ul>
     </div>
+    </div>
     <div class="photos">
-      <figure class="wide"><img src="photos/cabin-beams.jpg" alt="Inside the off-grid cabin during construction, with large milled timber beams under a wood ceiling" loading="lazy"><figcaption><b>Timber beams</b> Milled, cut, and set timber framing</figcaption></figure>
-      <figure><img src="photos/cabin-joinery.jpg" alt="Dovetailed timber joint with pines and mountains behind it" loading="lazy"><figcaption><b>Timber joinery</b> Dovetailed joint</figcaption></figure>
+      <figure><img src="photos/cabin-beams.jpg" width="2036" height="1524" alt="Inside the off-grid cabin during construction, with large milled timber beams under a wood ceiling" loading="lazy"><figcaption><b>Timber beams</b> Milled, cut, and set timber framing</figcaption></figure>
+      <figure><img src="photos/cabin-joinery.jpg" width="1068" height="1428" alt="Dovetailed timber joint with pines and mountains behind it" loading="lazy"><figcaption><b>Timber joinery</b> Dovetailed joint</figcaption></figure>
     </div>
   </article>
 
-  <article class="pictured">
-    <header><h3>BRDG</h3><p>Philadelphia<br>April to May 2026</p></header>
+  <article class="brdg">
+    <div class="job-text">
+    <header><h3>BRDG</h3><p><span>Philadelphia</span> <span class="date">April to May 2026</span></p></header>
     <div>
       <h4>Fabricator and Scenic Carpenter</h4>
       <ul><li>Built and installed cabinetry, retail displays and interactive tech features for a Nike product launch pop-up in a live retail space.</li></ul>
     </div>
+    </div>
     <div class="photos">
-      <figure class="wide"><img src="photos/nike-set.jpg" alt="Nike pop-up built as a talk show set, with a curved wood backdrop, desk and stage" loading="lazy"><figcaption><b>Nike launch pop-up</b> Fabrication and installation</figcaption></figure>
+      <figure><img src="photos/nike-set.jpg" width="1524" height="2036" alt="Nike pop-up built as a talk show set, with a curved wood backdrop, desk and stage" loading="lazy"><figcaption><b>Nike launch pop-up</b> Fabrication and installation</figcaption></figure>
     </div>
   </article>
 
-  <article class="pictured flip">
-    <header><h3>Mastercraft Interiors</h3><p>Park City and Salt Lake City, UT<br>June 2025 to March 2026</p></header>
+  <article class="mastercraft">
+    <div class="job-text">
+    <header><h3>Mastercraft Interiors</h3><p><span>Park City and Salt Lake City, UT</span> <span class="date">June 2025 to March 2026</span></p></header>
     <div>
       <h4>Finish Carpentry Lead and Crew Lead</h4>
       <ul>
@@ -90,14 +98,16 @@
         <li>Delegated tasks, mentored junior carpenters and solved problems on site.</li>
       </ul>
     </div>
+    </div>
     <div class="photos">
-      <figure><img src="photos/wood-ceiling.jpg" alt="Vaulted living space under construction with a wood plank ceiling and scaffolding" loading="lazy"><figcaption><b>Custom home in progress</b> Wood ceiling</figcaption></figure>
-      <figure><img src="photos/mountain-home.jpg" alt="Modern custom home with a dark wood soffit and a snowy mountain behind it" loading="lazy"><figcaption><b>Mountain home</b> Custom soffit</figcaption></figure>
+      <figure><img src="photos/wood-ceiling.jpg" width="1068" height="1396" alt="Vaulted living space under construction with a wood plank ceiling and scaffolding" loading="lazy"><figcaption><b>Custom home in progress</b> Wood ceiling</figcaption></figure>
+      <figure><img src="photos/mountain-home.jpg" width="1056" height="1280" alt="Modern custom home with a dark wood soffit and a snowy mountain behind it" loading="lazy"><figcaption><b>Mountain home</b> Custom soffit</figcaption></figure>
     </div>
   </article>
 
-  <article class="pictured">
-    <header><h3>Handy's Handyman Services</h3><p>Salt Lake City, UT<br>December 2024 to June 2025</p></header>
+  <article class="handys">
+    <div class="job-text">
+    <header><h3>Handy's Handyman Services</h3><p><span>Salt Lake City, UT</span> <span class="date">December 2024 to June 2025</span></p></header>
     <div>
       <h4>Project Manager, Estimator, Sales and Lead Technician</h4>
       <ul>
@@ -106,14 +116,16 @@
         <li>Main client contact from bid to closeout. Joined as a technician and moved up into estimating and sales.</li>
       </ul>
     </div>
+    </div>
     <div class="photos">
-      <figure class="wide"><img src="photos/handys-deck.jpg" alt="New wood deck with stairs and railing on the back of a house" loading="lazy" style="object-position: top"><figcaption><b>Residential project</b> Deck and stairs</figcaption></figure>
-      <figure><img src="photos/handys-room.jpg" alt="Finished room with white shiplap walls, navy French doors and shelving" loading="lazy"><figcaption><b>Room renovation</b> Shiplap and French doors</figcaption></figure>
+      <figure><img src="photos/handys-deck.jpg" width="1070" height="1184" alt="New wood deck with stairs and railing on the back of a house" loading="lazy"><figcaption><b>Residential project</b> Deck and stairs</figcaption></figure>
+      <figure><img src="photos/handys-room.jpg" width="972" height="1420" alt="Finished room with white shiplap walls, navy French doors and shelving" loading="lazy"><figcaption><b>Room renovation</b> Shiplap and French doors</figcaption></figure>
     </div>
   </article>
 
-  <article class="pictured flip">
-    <header><h3>Trim Art</h3><p>July 2023 to August 2024</p></header>
+  <article class="trim">
+    <div class="job-text">
+    <header><h3>Trim Art</h3><p><span class="date">July 2023 to August 2024</span></p></header>
     <div>
       <h4>Finish Carpenter and Commercial Installer</h4>
       <ul>
@@ -121,14 +133,16 @@
         <li>Built habits in sequencing, time management and quality control.</li>
       </ul>
     </div>
+    </div>
     <div class="photos">
-      <figure class="wide"><img src="photos/conference-room.jpg" alt="Eccles Center tiered conference room with curved stone-topped desks and a wood feature wall" loading="lazy"><figcaption><b>Eccles Center</b> Conference room</figcaption></figure>
-      <figure><img src="photos/kitchen.jpg" alt="Kitchen with white shaker cabinets and a wood island" loading="lazy"><figcaption><b>Kitchen</b> Cabinetry and island</figcaption></figure>
+      <figure><img src="photos/conference-room.jpg" width="1068" height="776" alt="Eccles Center tiered conference room with curved stone-topped desks and a wood feature wall" loading="lazy"><figcaption><b>Eccles Center</b> Conference room</figcaption></figure>
+      <figure><img src="photos/kitchen.jpg" width="1068" height="1046" alt="Kitchen with white shaker cabinets and a wood island" loading="lazy"><figcaption><b>Kitchen</b> Cabinetry and island</figcaption></figure>
     </div>
   </article>
 
-  <article class="pictured">
-    <header><h3>Challis Woodworking</h3><p>December 2022 to July 2023</p></header>
+  <article class="challis">
+    <div class="job-text">
+    <header><h3>Challis Woodworking</h3><p><span class="date">December 2022 to July 2023</span></p></header>
     <div>
       <h4>Custom Woodworking Apprentice</h4>
       <ul>
@@ -136,9 +150,10 @@
         <li>Helped with workflow coordination, material handling and quality control.</li>
       </ul>
     </div>
+    </div>
     <div class="photos">
-      <figure><img src="photos/floating-stairs.jpg" alt="Floating wood staircase with glass railing beside a slatted wood wall" loading="lazy"><figcaption><b>Floating staircase</b> Wood treads</figcaption></figure>
-      <figure><img src="photos/curved-stairs.jpg" alt="Curved staircase seen from above, with wood treads, wood handrail and black metal balusters" loading="lazy"><figcaption><b>Curved staircase</b> Treads and handrail</figcaption></figure>
+      <figure><img src="photos/floating-stairs.jpg" width="927" height="1544" alt="Floating wood staircase with glass railing beside a slatted wood wall" loading="lazy"><figcaption><b>Floating staircase</b> Wood treads</figcaption></figure>
+      <figure><img src="photos/curved-stairs.jpg" width="876" height="1460" alt="Curved staircase seen from above, with wood treads, wood handrail and black metal balusters" loading="lazy"><figcaption><b>Curved staircase</b> Treads and handrail</figcaption></figure>
     </div>
   </article>
 
