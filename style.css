@@ -153,5 +153,48 @@ footer a { padding: 8px 0; text-decoration-color: currentColor; }
   :is(.mastercraft, .handys, .challis) figure:first-child { grid-column: 1 / 8; }
   :is(.mastercraft, .handys, .challis) figure + figure { grid-column: 8 / -1; align-self: end; }
 }
-@media (max-width: 480px) { .panels ul { grid-template-columns: 1fr; gap: 20px; } }
+/* Phones only. Each job reads: name and dates, main photo, details, second photo */
+@media (max-width: 640px) {
+  :root {
+    --t-hero: clamp(2.375rem, 11.6vw, 3.25rem);
+    --t-section: 2.25rem;
+    --t-job: 1.875rem;
+    --t-role: 1.3125rem;
+    --t-lede: 1.125rem;
+    --t-body: 1.0625rem;
+    --t-small: .9375rem;
+  }
+  section { padding-top: 56px; padding-bottom: 56px; }
+  .section-head { align-items: baseline; gap: 4px 20px; margin-bottom: 28px; }
+  .nav { padding-top: 16px; padding-bottom: 8px; }
+  .nav .name { font-size: 2.125rem; }
+
+  .hero { display: flex; flex-direction: column; gap: 0; padding-top: 24px; background: var(--spruce); }
+  .hero-text { display: contents; }
+  .portrait { order: 1; width: calc(100% + 2 * var(--edge)); margin: 28px calc(-1 * var(--edge)) 0; }
+  .hero p { order: 2; margin: 28px 0 44px; }
+
+  .experience article { gap: 20px 12px; padding-bottom: 64px; }
+  article header { display: block; padding-top: 16px; }
+  header p { margin-top: 6px; padding: 0; line-height: 1.45; }
+  .experience figure:first-child { order: 1; grid-column: 1 / -1; margin: 0 calc(-1 * var(--edge)); }
+  .experience figure:first-child figcaption { margin-left: var(--edge); }
+  .job-text > div { order: 2; }
+  .experience figure + figure { order: 3; grid-column: 1 / -1; margin-top: 8px; }
+  .experience ul { margin-top: 10px; }
+
+  /* Two upright photos sit side by side at the same height */
+  .experience .handys { grid-template-columns: .904fr .685fr; }
+  .experience .challis { grid-template-columns: 1fr 1fr; }
+  .experience :is(.handys, .challis) figure { order: 1; grid-column: auto; margin: 0; }
+  .experience :is(.handys, .challis) figure figcaption { margin-left: 0; }
+
+  .experience .brdg { margin-bottom: 56px; padding-top: 32px !important; padding-bottom: 48px !important; }
+  .brdg header { padding-top: 0; border: 0; }
+
+  summary { padding: 20px 0; }
+  .panels ul { grid-template-columns: 1fr; gap: 18px; padding-top: 28px; }
+  .panels ul:not(.open) { display: none; }
+  .contact p { margin: 20px 0 16px; }
+}
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
